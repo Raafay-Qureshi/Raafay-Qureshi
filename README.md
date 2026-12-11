@@ -1,6 +1,6 @@
 ### Hi, I'm Raafay Qureshi
 
-Computer Science student at Wilfrid Laurier University (finishing coursework Dec 2026), based in Waterloo / Mississauga, ON.  
+4th year Computer Science student at Wilfrid Laurier University, based in Waterloo / Mississauga, ON.  
 Most recently **Partnerships Intern (AI & Automation)** at **Relay Financial Technologies**, where I built internal Python tools, a searchable partner knowledge base, and CRM workflows using Claude Code and Cursor.
 
 I like building full-stack web apps, systems tooling, and practical AI workflows where deterministic code owns the decisions.
